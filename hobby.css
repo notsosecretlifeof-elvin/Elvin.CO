@@ -1,0 +1,46 @@
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Press+Start+2P&display=swap");
+body {
+  font-family: Arial, sans-serif;
+  color: black;
+  background-color: #ede9e2;
+  text-align: center;
+  scroll-behavior: smooth;
+}
+.top-section {
+  color:white;
+  padding:300px;
+  background-image: url("Screenshot 2025-09-05 092252.png");
+  background-attachment: fixed;
+  background-size:cover;
+  background-repeat: no-repeat;
+}
+.top-section h1 p a{
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+header{
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 10px 20px;
+  background-color: #ede9e2;
+  
+}
+header h1 {
+  font-family: "Bebas Neue", system-ui;
+  margin-left: auto;
+  margin-right: auto;
+  font-size: 20px;
+  background-color: #ede9e2;
+}
+.product-section {
+  margin: 40px 0;
+}
+.product-section img {
+  margin: 10px;
+  border-radius: 10px;
+}
+main{
+    font-family: "Bebas Neue", system-ui;
+}
